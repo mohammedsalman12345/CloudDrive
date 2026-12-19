@@ -1,0 +1,7 @@
+name = "clouddrive-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-19"
+
+[[r2_buckets]]
+binding = "FILES_BUCKET"
+bucket_name = "REPLACE_WITH_YOUR_R2_BUCKET"
